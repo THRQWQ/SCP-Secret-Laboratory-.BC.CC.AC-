@@ -7,7 +7,7 @@ ZH
 
 EN
 A pretty handy plugin: a chat plugin, made for players who don't want to use a mic.
-How to use: players type in the game console (default key: ~): ".BC what you want to say"
+How to use: players type in the game console (default key: ~): ".BC + what you want to say"
 (The prompt defaults to generating configuration files in Chinese)
 
 .BC is global chat. All players can see it.
